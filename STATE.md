@@ -1,6 +1,8 @@
 # csdn-dashboard — 项目状态
 
 > 本文件是**规划 Agent 与执行 Agent 的共享接口**。
+> 规划方更新「当前状态 / 下一步」，执行方读它开工；执行方回写「已完成」。
+> 改完记得更新时间戳。
 
 ## 目标
 
@@ -8,20 +10,18 @@
 
 ## 当前状态
 
-- **阶段**: Gitee 数据链路修复完成, 待补 iOS 端
-- **最后活动**: 2026-11-02
-- **规模**: 365 文件 / 16.1 MB
+- **阶段**: （待定）
+- **最后活动**: 2026-12-09
+- **规模**: 363 文件 / 11.8 MB
 - **类型**: project
 
 ## 已完成
 
-- Gitee 空仓库判定修复 (9 人有提交 / 24 人从未提交)
-- 21 项前端缺陷修复, 移动端 551px -> 375px
+- （待补充）
 
 ## 下一步
 
-- [ ] 李振宇的 Gitee URL 补全 (需要 owner+repo 全名)
-- [ ] post_count 含 37 篇已删帖, 需决定改统计层还是前端标注
+- [ ] （待补充：具体到可执行的动作）
 
 ## 关键决策
 
@@ -29,10 +29,18 @@
 
 ## 产出物
 
-- `index.html`
-- `student.html`
+- `ALIYUN_DEPLOY.md`
+- `DEPLOY.md`
+- `INDEX.md`
+- `README.md`
+- `analytics.html`
+- `backtest_btc.py`
+- `backtest_soxx.py`
+- `backtest_soxx_report.md`
 
 ## 相关
 
 - 项目索引: `projects.json` (id: `csdn-dashboard`)
 - 路径: `D:\WebArchives\csdn-dashboard`
+
+<sub>最后更新: 2026-12-09 09:33 · 由 scripts/lifesos_project_index.py 生成</sub>
