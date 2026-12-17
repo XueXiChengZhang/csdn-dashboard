@@ -1,0 +1,331 @@
+{
+  "date": "2026-12-18",
+  "snapshots": [
+    {
+      "at": "2026-12-18T01:08:16",
+      "total_students": 34,
+      "total_posts": 1275,
+      "class_stats": {
+        "computed_at": "2026-12-18T01:08:16",
+        "students_total": 34,
+        "students_with_csdn": 34,
+        "students_active": 34,
+        "csdn": {
+          "total_posts": 1275,
+          "total_views": 228202,
+          "total_likes": 1329,
+          "total_comments": 3,
+          "total_collections": 2352
+        }
+      },
+      "students_summary": [
+        {
+          "sid": "240110102",
+          "name": "庞嘉良",
+          "post_count": 46,
+          "total_views": 9451,
+          "profile_views": 9451,
+          "article_views_sum": 9390,
+          "views_source": "profile"
+        },
+        {
+          "sid": "240110103",
+          "name": "李瑞",
+          "post_count": 18,
+          "total_views": 9052,
+          "profile_views": 9052,
+          "article_views_sum": 9027,
+          "views_source": "profile"
+        },
+        {
+          "sid": "240110104",
+          "name": "彭轩昊",
+          "post_count": 12,
+          "total_views": 2389,
+          "profile_views": 2389,
+          "article_views_sum": 2375,
+          "views_source": "profile"
+        },
+        {
+          "sid": "240110106",
+          "name": "武明光",
+          "post_count": 38,
+          "total_views": 6429,
+          "profile_views": 6429,
+          "article_views_sum": 6361,
+          "views_source": "profile"
+        },
+        {
+          "sid": "240110108",
+          "name": "陈艳",
+          "post_count": 56,
+          "total_views": 9644,
+          "profile_views": null,
+          "article_views_sum": 9644,
+          "views_source": "articles"
+        },
+        {
+          "sid": "240110110",
+          "name": "李振宇",
+          "post_count": 9,
+          "total_views": 1736,
+          "profile_views": null,
+          "article_views_sum": 1736,
+          "views_source": "articles"
+        },
+        {
+          "sid": "240110112",
+          "name": "韩博",
+          "post_count": 41,
+          "total_views": 9076,
+          "profile_views": null,
+          "article_views_sum": 9076,
+          "views_source": "articles"
+        },
+        {
+          "sid": "240110113",
+          "name": "牛佳祺",
+          "post_count": 48,
+          "total_views": 7322,
+          "profile_views": 7322,
+          "article_views_sum": 7079,
+          "views_source": "profile"
+        },
+        {
+          "sid": "240110114",
+          "name": "高宾",
+          "post_count": 52,
+          "total_views": 8873,
+          "profile_views": 8873,
+          "article_views_sum": 9014,
+          "views_source": "profile"
+        },
+        {
+          "sid": "240110115",
+          "name": "董泽玉",
+          "post_count": 12,
+          "total_views": 2146,
+          "profile_views": 2146,
+          "article_views_sum": 2142,
+          "views_source": "profile"
+        },
+        {
+          "sid": "240110117",
+          "name": "韩泽威",
+          "post_count": 52,
+          "total_views": 7941,
+          "profile_views": null,
+          "article_views_sum": 7941,
+          "views_source": "articles"
+        },
+        {
+          "sid": "240110118",
+          "name": "黄中旭",
+          "post_count": 29,
+          "total_views": 5145,
+          "profile_views": 5145,
+          "article_views_sum": 5097,
+          "views_source": "profile"
+        },
+        {
+          "sid": "240110119",
+          "name": "康子健",
+          "post_count": 16,
+          "total_views": 2823,
+          "profile_views": null,
+          "article_views_sum": 2823,
+          "views_source": "articles"
+        },
+        {
+          "sid": "240110120",
+          "name": "杨智",
+          "post_count": 37,
+          "total_views": 6505,
+          "profile_views": 6505,
+          "article_views_sum": 6155,
+          "views_source": "profile"
+        },
+        {
+          "sid": "240110121",
+          "name": "吕致迅",
+          "post_count": 47,
+          "total_views": 8820,
+          "profile_views": 8820,
+          "article_views_sum": 8985,
+          "views_source": "profile"
+        },
+        {
+          "sid": "240110122",
+          "name": "季政科",
+          "post_count": 46,
+          "total_views": 7426,
+          "profile_views": 7426,
+          "article_views_sum": 7304,
+          "views_source": "profile"
+        },
+        {
+          "sid": "240110126",
+          "name": "刘名昊",
+          "post_count": 7,
+          "total_views": 1361,
+          "profile_views": 1361,
+          "article_views_sum": 1356,
+          "views_source": "profile"
+        },
+        {
+          "sid": "240110128",
+          "name": "李可欣",
+          "post_count": 55,
+          "total_views": 8520,
+          "profile_views": 8520,
+          "article_views_sum": 8380,
+          "views_source": "profile"
+        },
+        {
+          "sid": "240110129",
+          "name": "冯雪娇",
+          "post_count": 55,
+          "total_views": 9903,
+          "profile_views": 9903,
+          "article_views_sum": 9939,
+          "views_source": "profile"
+        },
+        {
+          "sid": "240110130",
+          "name": "吕涵",
+          "post_count": 32,
+          "total_views": 5517,
+          "profile_views": 5517,
+          "article_views_sum": 5448,
+          "views_source": "profile"
+        },
+        {
+          "sid": "240110201",
+          "name": "郑翔",
+          "post_count": 37,
+          "total_views": 6458,
+          "profile_views": 6458,
+          "article_views_sum": 6399,
+          "views_source": "profile"
+        },
+        {
+          "sid": "240110207",
+          "name": "吴梦瑶",
+          "post_count": 50,
+          "total_views": 8173,
+          "profile_views": 8173,
+          "article_views_sum": 8095,
+          "views_source": "profile"
+        },
+        {
+          "sid": "240110209",
+          "name": "沈亿",
+          "post_count": 43,
+          "total_views": 7151,
+          "profile_views": 7151,
+          "article_views_sum": 7360,
+          "views_source": "profile"
+        },
+        {
+          "sid": "240110212",
+          "name": "张昊",
+          "post_count": 45,
+          "total_views": 7765,
+          "profile_views": 7765,
+          "article_views_sum": 7740,
+          "views_source": "profile"
+        },
+        {
+          "sid": "240110213",
+          "name": "杜广庆",
+          "post_count": 46,
+          "total_views": 11253,
+          "profile_views": 11253,
+          "article_views_sum": 10871,
+          "views_source": "profile"
+        },
+        {
+          "sid": "240110215",
+          "name": "郑泽镪",
+          "post_count": 59,
+          "total_views": 10893,
+          "profile_views": 10893,
+          "article_views_sum": 10578,
+          "views_source": "profile"
+        },
+        {
+          "sid": "240110220",
+          "name": "任晓莉",
+          "post_count": 42,
+          "total_views": 7023,
+          "profile_views": 7023,
+          "article_views_sum": 7053,
+          "views_source": "profile"
+        },
+        {
+          "sid": "240110221",
+          "name": "王森",
+          "post_count": 19,
+          "total_views": 3597,
+          "profile_views": 3597,
+          "article_views_sum": 3568,
+          "views_source": "profile"
+        },
+        {
+          "sid": "240110224",
+          "name": "王润田",
+          "post_count": 19,
+          "total_views": 3297,
+          "profile_views": 3297,
+          "article_views_sum": 3275,
+          "views_source": "profile"
+        },
+        {
+          "sid": "240110225",
+          "name": "赵丁闫",
+          "post_count": 26,
+          "total_views": 2286,
+          "profile_views": 2286,
+          "article_views_sum": 2230,
+          "views_source": "profile"
+        },
+        {
+          "sid": "240110226",
+          "name": "王明硕",
+          "post_count": 41,
+          "total_views": 6909,
+          "profile_views": 6909,
+          "article_views_sum": 6751,
+          "views_source": "profile"
+        },
+        {
+          "sid": "240110227",
+          "name": "张宇梦",
+          "post_count": 46,
+          "total_views": 7544,
+          "profile_views": 7544,
+          "article_views_sum": 7541,
+          "views_source": "profile"
+        },
+        {
+          "sid": "240110232",
+          "name": "王翼洲",
+          "post_count": 43,
+          "total_views": 7139,
+          "profile_views": 7139,
+          "article_views_sum": 6715,
+          "views_source": "profile"
+        },
+        {
+          "sid": "240110233",
+          "name": "王杰",
+          "post_count": 51,
+          "total_views": 8635,
+          "profile_views": 8635,
+          "article_views_sum": 8674,
+          "views_source": "profile"
+        }
+      ]
+    }
+  ]
+}
