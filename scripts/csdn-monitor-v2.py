@@ -279,6 +279,20 @@ def parse_gitee_repo(gitee_url):
     return owner, repo
 
 
+def parse_extra_gitee(note):
+    """备注里 '副仓: <url> <url>' → [(owner, repo, url)]，供 ECS 合并额外仓库。"""
+    out = []
+    m = re.search(r"副仓\s*:\s*(.*)", note or "")
+    if not m:
+        return out
+    for u in re.findall(r"https?://gitee\.com/[^\s]+", m.group(1)):
+        o, r = parse_gitee_repo(u)
+        if o and r:
+            out.append({"owner": o, "repo": r,
+                        "url": f"https://gitee.com/{o}/{r}"})
+    return out
+
+
 # ---------- CSDN 抓取 (复用 v1 逻辑, 精简) ----------
 CSDN_HEADERS = {
     "User-Agent": UA,
@@ -1156,6 +1170,8 @@ def write_data_json(students_state, fetch_meta, class_stats=None):
                 "days_since_update": g.get("days_since_update"),
                 "updated_since_last_check": bool(g.get("updated_since_last_check", False)),
                 "commits_delta": g.get("commits_delta"),
+                # ★ 2026-12-22: 同一学生名下其它仓库 (从 watchlist 备注登记)
+                "extra_repos": g.get("extra_repos", []),
             },
         })
 
@@ -1415,6 +1431,14 @@ def build_report(students_state, missing_csdn, fetch_meta, class_stats):
                 lines.append("   - Gitee: 仓库不存在 (HTTP 404)")
             else:
                 lines.append(f"   - Gitee: 未抓取 ({g.get('err') or '?'})")
+        extras = g.get("extra_repos") or []
+        if extras:
+            bits = []
+            for x in extras:
+                cc2 = x.get("commit_count") or 0
+                bits.append(f"{x['owner']}/{x['repo']} {cc2} commit"
+                            + (f" · {str(x.get('pushed_at', ''))[:10]}" if x.get("pushed_at") else ""))
+            lines.append("   - Gitee 副仓: " + "；".join(bits))
         lines.append("")
     return "\n".join(lines)
 
@@ -1563,6 +1587,7 @@ def fetch_csdn_for_student(st):
         "posts": [], "new_posts": [], "stats": {}, "csdn_err": "",
         "gitee_status": "pending",
         "gitee_url": st.get("gitee", ""),
+        "gitee_extra": parse_extra_gitee(st.get("note", "")),
         "gitee": {},  # 仅存放 fetch_gitee_all() 的结果
     }
     if st["csdn"]:
@@ -1778,6 +1803,22 @@ def merge_ecs_gitee(rec, ecs_map, last_state=None):
                 g["days_since_update"] = (_date.today() - _date(y, m, dd)).days
             except Exception:
                 pass
+
+    # ★ 副仓 (2026-12-22): 备注里登记的其它仓库一起展示, 不影响主仓判定
+    extras = []
+    for ex in (rec.get("gitee_extra") or []):
+        k2 = f"{ex['owner']}/{ex['repo']}"
+        e2 = ecs_map.get(k2) or {}
+        extras.append({
+            "owner": ex["owner"], "repo": ex["repo"], "url": ex["url"],
+            "status": e2.get("status", ""), "ok": bool(e2.get("ok")),
+            "empty": bool(e2.get("empty")), "err": e2.get("err", ""),
+            "commit_count": int(e2.get("commit_count") or 0),
+            "pushed_at": e2.get("pushed_at", ""), "sha": e2.get("sha", ""),
+            "subject": e2.get("subject", ""), "source": e2.get("source", ""),
+            "last_activity_at": e2.get("last_activity_at", ""),
+        })
+    g["extra_repos"] = extras
 
     g["ecs_collected"] = True
     rec["gitee"] = g
@@ -2160,7 +2201,8 @@ def run(args):
         for st in students:
             students_state.append({
                 "sid": st["sid"], "name": st["name"],
-                "csdn": st["csdn"], "gitee_url": st["gitee"], "gitee": {},
+                "csdn": st["csdn"], "gitee_url": st["gitee"],
+                "gitee_extra": parse_extra_gitee(st.get("note", "")), "gitee": {},
                 "csdn_username": "",
                 "csdn_status": "skipped",
                 "posts": [], "new_posts": [], "stats": {}, "csdn_err": "skipped (--gitee-only)",

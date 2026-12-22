@@ -232,6 +232,10 @@
       border: 0.6pt solid var(--brand);
     }
     .gitee-card-detail .gitee-actions a:hover { background: var(--brand-deeper); }
+    .gitee-card-detail .gitee-extra {
+      margin-top: 10px; font-size: 12px; line-height: 1.6; color: var(--stone);
+    }
+    .gitee-card-detail .gitee-extra a { color: var(--brand-deeper); text-decoration: none; }
     .gitee-card-detail.fail { border-color: var(--accent); background: var(--accent-soft); }
     .gitee-card-detail.fail .gitee-ico { background: var(--accent); color: var(--ivory); }
     .gitee-card-detail.empty { text-align: center; padding: 24px; color: var(--stone); }
@@ -777,7 +781,17 @@ function renderGitee(stu) {
           : '<dd style="color:var(--stone);" title="force push / 删分支导致历史重写，上次可见的 ' +
             escapeHtml(String(Math.abs(Number(dv)))) + ' 个提交已不在">历史被重写 (' +
             escapeHtml(String(Math.abs(Number(dv)))) + ' 个提交已不在)</dd>';
-    return `<div class="gitee-card-detail">
+    const extraHtml = () => {
+    const xs = g.extra_repos || [];
+    if (!xs.length) return '';
+    const bits = xs.map((x) => {
+      const c = Number.isFinite(Number(x.commit_count)) ? Number(x.commit_count) : '—';
+      const d = String(x.pushed_at || '').slice(0, 10);
+      return `<a href="${escapeHtml(x.url)}" target="_blank" rel="noopener">${escapeHtml(x.owner + '/' + x.repo)}</a> ${c} commit${d ? ' · ' + escapeHtml(d) : ''}`;
+    });
+    return `<div class="gitee-extra">📎 副仓: ${bits.join('；')}</div>`;
+  };
+  return `<div class="gitee-card-detail">
       <div class="gitee-ico">💾</div>
       <div class="gitee-info">
         <h3>Gitee 仓库 ${fresh}</h3>
@@ -800,6 +814,7 @@ function renderGitee(stu) {
           <dt>最新提交</dt>
           <dd title="${escapeHtml(subjectRaw)}">${subjectShort ? escapeHtml(subjectShort) : '<span class="dim">— (未抓到提交信息)</span>'}</dd>
         </dl>
+        ${extraHtml()}
       </div>
       <div class="gitee-actions">
         <a href="${escapeHtml(g.url)}" target="_blank" rel="noopener">访问仓库 ↗</a>
