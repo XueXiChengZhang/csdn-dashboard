@@ -326,6 +326,376 @@
           "views_source": "profile"
         }
       ]
+    },
+    {
+      "at": "2026-12-30T05:30:02",
+      "total_students": 34,
+      "total_posts": 1385,
+      "class_stats": {
+        "computed_at": "2026-12-30T05:30:02",
+        "students_total": 34,
+        "students_with_csdn": 34,
+        "students_active": 34,
+        "students_inactive": 0,
+        "csdn": {
+          "total_posts": 1385,
+          "total_views": 247124,
+          "total_likes": 1491,
+          "total_comments": 3,
+          "total_collections": 2567,
+          "avg_posts_per_active": 40.74,
+          "avg_views_per_student": 7268.4
+        },
+        "gitee": {
+          "students_with_repo": 17,
+          "total_commits": 258,
+          "total_stars": 1,
+          "total_forks": 2,
+          "avg_commits_per_student": 15.2
+        }
+      },
+      "students_summary": [
+        {
+          "sid": "240110102",
+          "name": "庞嘉良",
+          "post_count": 51,
+          "total_views": 10714,
+          "gitee_ok": true,
+          "gitee_commit_count": 3,
+          "gitee_sha": "277db2b",
+          "gitee_date": "2026-11-05T05:55:19+00:00"
+        },
+        {
+          "sid": "240110103",
+          "name": "李瑞",
+          "post_count": 18,
+          "total_views": 9138,
+          "gitee_ok": true,
+          "gitee_commit_count": 38,
+          "gitee_sha": "c9ede92",
+          "gitee_date": "2026-12-29T15:38:54+08:00"
+        },
+        {
+          "sid": "240110104",
+          "name": "彭轩昊",
+          "post_count": 14,
+          "total_views": 2824,
+          "gitee_ok": false,
+          "gitee_commit_count": 0,
+          "gitee_sha": "",
+          "gitee_date": ""
+        },
+        {
+          "sid": "240110106",
+          "name": "武明光",
+          "post_count": 38,
+          "total_views": 6530,
+          "gitee_ok": false,
+          "gitee_commit_count": 0,
+          "gitee_sha": "",
+          "gitee_date": ""
+        },
+        {
+          "sid": "240110108",
+          "name": "陈艳",
+          "post_count": 65,
+          "total_views": 11631,
+          "gitee_ok": true,
+          "gitee_commit_count": 6,
+          "gitee_sha": "185c46b",
+          "gitee_date": "2026-12-07T00:47:30+00:00"
+        },
+        {
+          "sid": "240110110",
+          "name": "李振宇",
+          "post_count": 10,
+          "total_views": 2049,
+          "gitee_ok": true,
+          "gitee_commit_count": 3,
+          "gitee_sha": "0fb30b2",
+          "gitee_date": "2026-12-04T01:02:56+00:00"
+        },
+        {
+          "sid": "240110112",
+          "name": "韩博",
+          "post_count": 45,
+          "total_views": 9835,
+          "gitee_ok": true,
+          "gitee_commit_count": 63,
+          "gitee_sha": "7f59c94",
+          "gitee_date": "2026-12-23T09:37:01+08:00"
+        },
+        {
+          "sid": "240110113",
+          "name": "牛佳祺",
+          "post_count": 63,
+          "total_views": 7296,
+          "gitee_ok": true,
+          "gitee_commit_count": 5,
+          "gitee_sha": "fa377c8",
+          "gitee_date": "2026-12-06T23:31:41+08:00"
+        },
+        {
+          "sid": "240110114",
+          "name": "高宾",
+          "post_count": 52,
+          "total_views": 8873,
+          "gitee_ok": true,
+          "gitee_commit_count": 5,
+          "gitee_sha": "5b97ac6",
+          "gitee_date": "2026-11-02T09:51:30+08:00"
+        },
+        {
+          "sid": "240110115",
+          "name": "董泽玉",
+          "post_count": 15,
+          "total_views": 2142,
+          "gitee_ok": true,
+          "gitee_commit_count": 3,
+          "gitee_sha": "89c4886",
+          "gitee_date": "2026-11-17T09:09:55+08:00"
+        },
+        {
+          "sid": "240110117",
+          "name": "韩泽威",
+          "post_count": 52,
+          "total_views": 7941,
+          "gitee_ok": true,
+          "gitee_commit_count": 91,
+          "gitee_sha": "5151763",
+          "gitee_date": "2026-12-24T16:21:07+08:00"
+        },
+        {
+          "sid": "240110118",
+          "name": "黄中旭",
+          "post_count": 29,
+          "total_views": 5145,
+          "gitee_ok": true,
+          "gitee_commit_count": 6,
+          "gitee_sha": "180ac98",
+          "gitee_date": "2026-12-25T09:07:20+08:00"
+        },
+        {
+          "sid": "240110119",
+          "name": "康子健",
+          "post_count": 16,
+          "total_views": 2858,
+          "gitee_ok": true,
+          "gitee_commit_count": 2,
+          "gitee_sha": "4f6256e",
+          "gitee_date": "2026-10-29T14:51:33+08:00"
+        },
+        {
+          "sid": "240110120",
+          "name": "杨智",
+          "post_count": 40,
+          "total_views": 7018,
+          "gitee_ok": true,
+          "gitee_commit_count": 3,
+          "gitee_sha": "9b631b0",
+          "gitee_date": "2026-11-04T01:04:25+00:00"
+        },
+        {
+          "sid": "240110121",
+          "name": "吕致迅",
+          "post_count": 54,
+          "total_views": 10360,
+          "gitee_ok": true,
+          "gitee_commit_count": 10,
+          "gitee_sha": "cf5bc02",
+          "gitee_date": "2026-12-21T21:59:15+08:00"
+        },
+        {
+          "sid": "240110122",
+          "name": "季政科",
+          "post_count": 52,
+          "total_views": 8372,
+          "gitee_ok": true,
+          "gitee_commit_count": 14,
+          "gitee_sha": "84082fd",
+          "gitee_date": "2026-11-23T00:46:25+00:00"
+        },
+        {
+          "sid": "240110126",
+          "name": "刘名昊",
+          "post_count": 7,
+          "total_views": 1371,
+          "gitee_ok": false,
+          "gitee_commit_count": 0,
+          "gitee_sha": "",
+          "gitee_date": ""
+        },
+        {
+          "sid": "240110128",
+          "name": "李可欣",
+          "post_count": 61,
+          "total_views": 9388,
+          "gitee_ok": true,
+          "gitee_commit_count": 3,
+          "gitee_sha": "77d308d",
+          "gitee_date": "2026-12-14T08:16:54+08:00"
+        },
+        {
+          "sid": "240110129",
+          "name": "冯雪娇",
+          "post_count": 59,
+          "total_views": 10663,
+          "gitee_ok": true,
+          "gitee_commit_count": 3,
+          "gitee_sha": "ffebc9b",
+          "gitee_date": "2026-11-27T09:25:46+08:00"
+        },
+        {
+          "sid": "240110130",
+          "name": "吕涵",
+          "post_count": 32,
+          "total_views": 5512,
+          "gitee_ok": false,
+          "gitee_commit_count": 0,
+          "gitee_sha": "",
+          "gitee_date": ""
+        },
+        {
+          "sid": "240110201",
+          "name": "郑翔",
+          "post_count": 37,
+          "total_views": 6491,
+          "gitee_ok": true,
+          "gitee_commit_count": 0,
+          "gitee_sha": "e779f38",
+          "gitee_date": "2026-11-23T00:38:36+00:00"
+        },
+        {
+          "sid": "240110207",
+          "name": "吴梦瑶",
+          "post_count": 50,
+          "total_views": 8279,
+          "gitee_ok": false,
+          "gitee_commit_count": 0,
+          "gitee_sha": "",
+          "gitee_date": "2026-11-25T00:00:00+08:00"
+        },
+        {
+          "sid": "240110209",
+          "name": "沈亿",
+          "post_count": 46,
+          "total_views": 7786,
+          "gitee_ok": false,
+          "gitee_commit_count": 0,
+          "gitee_sha": "",
+          "gitee_date": "2026-11-03T00:00:00+08:00"
+        },
+        {
+          "sid": "240110212",
+          "name": "张昊",
+          "post_count": 48,
+          "total_views": 8322,
+          "gitee_ok": false,
+          "gitee_commit_count": 0,
+          "gitee_sha": "",
+          "gitee_date": "2026-09-09T00:00:00+08:00"
+        },
+        {
+          "sid": "240110213",
+          "name": "杜广庆",
+          "post_count": 48,
+          "total_views": 11719,
+          "gitee_ok": false,
+          "gitee_commit_count": 0,
+          "gitee_sha": "",
+          "gitee_date": "2026-12-05T00:00:00+08:00"
+        },
+        {
+          "sid": "240110215",
+          "name": "郑泽镪",
+          "post_count": 63,
+          "total_views": 11840,
+          "gitee_ok": false,
+          "gitee_commit_count": 0,
+          "gitee_sha": "",
+          "gitee_date": ""
+        },
+        {
+          "sid": "240110220",
+          "name": "任晓莉",
+          "post_count": 47,
+          "total_views": 8056,
+          "gitee_ok": false,
+          "gitee_commit_count": 0,
+          "gitee_sha": "",
+          "gitee_date": "2026-12-01T00:00:00+08:00"
+        },
+        {
+          "sid": "240110221",
+          "name": "王森",
+          "post_count": 19,
+          "total_views": 3647,
+          "gitee_ok": false,
+          "gitee_commit_count": 0,
+          "gitee_sha": "",
+          "gitee_date": "2026-12-04T00:00:00+08:00"
+        },
+        {
+          "sid": "240110224",
+          "name": "王润田",
+          "post_count": 25,
+          "total_views": 4435,
+          "gitee_ok": false,
+          "gitee_commit_count": 0,
+          "gitee_sha": "",
+          "gitee_date": "2026-09-17T00:00:00+08:00"
+        },
+        {
+          "sid": "240110225",
+          "name": "赵丁闫",
+          "post_count": 27,
+          "total_views": 2353,
+          "gitee_ok": false,
+          "gitee_commit_count": 0,
+          "gitee_sha": "",
+          "gitee_date": "2026-12-03T00:00:00+08:00"
+        },
+        {
+          "sid": "240110226",
+          "name": "王明硕",
+          "post_count": 41,
+          "total_views": 7011,
+          "gitee_ok": false,
+          "gitee_commit_count": 0,
+          "gitee_sha": "",
+          "gitee_date": "2026-12-18T00:00:00+08:00"
+        },
+        {
+          "sid": "240110227",
+          "name": "张宇梦",
+          "post_count": 52,
+          "total_views": 8871,
+          "gitee_ok": false,
+          "gitee_commit_count": 0,
+          "gitee_sha": "",
+          "gitee_date": "2026-12-01T00:00:00+08:00"
+        },
+        {
+          "sid": "240110232",
+          "name": "王翼洲",
+          "post_count": 50,
+          "total_views": 8578,
+          "gitee_ok": false,
+          "gitee_commit_count": 0,
+          "gitee_sha": "",
+          "gitee_date": "2026-12-06T00:00:00+08:00"
+        },
+        {
+          "sid": "240110233",
+          "name": "王杰",
+          "post_count": 59,
+          "total_views": 10076,
+          "gitee_ok": false,
+          "gitee_commit_count": 0,
+          "gitee_sha": "",
+          "gitee_date": "2026-11-25T00:00:00+08:00"
+        }
+      ]
     }
   ]
 }
